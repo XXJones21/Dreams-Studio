@@ -1,0 +1,127 @@
+{
+ "1": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "51a483cc6c21fcb52018d28cfc2d8ed7063a6944e2b116de6eb6c91b67f4f3fa.png"
+  }
+ },
+ "2": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "8629905727f0b096b02366f3e85e53e82e2ce7b099d5dde3ea4e8267dce0cf80.png"
+  }
+ },
+ "3": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "0076fc09042f8b1db46f2383b6c0bcd8557a7bda61cd5624d693ad3956731ad7.png"
+  }
+ },
+ "4": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "c09d6966125d739b9a25e7b37bf4f4c9c5c9a2dd488d58baf50b156fd41e2ce9.png"
+  }
+ },
+ "5": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "35f5e9c85b37621bf5d348103c3093826959de8a5599e9fde54624bc5956af7e.png"
+  }
+ },
+ "6": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "0389cb4f0612e6d7f3072446a672dddd402c3566e78b75f140013373d4fafae0.png"
+  }
+ },
+ "7": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "da6064dfbcace72727cc296eb57bf55f3d84154af171463cadc7580fac584cd7.png"
+  }
+ },
+ "8": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "2fa9f63cd64044650b3746f4d4b83f1291605aa94ff37e93af3754574a9b1a7a.png"
+  }
+ },
+ "9": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "9ac3368c4a95ef32f5af2ea0b0069db2ff7610f5a41dda573acb5302b04eb227.png"
+  }
+ },
+ "50": {
+  "class_type": "HappyWanReferenceToVideoApi",
+  "inputs": {
+   "model": "happywan",
+   "model.prompt": "One single continuous first-person take, 30 seconds, with no cuts. The camera is my own eyes: a tired father who has followed his daughter down a children's tube slide and falls into the Playways, an impossible, endless indoor play place. The only part of me ever visible is my own two bare hands and forearms at the bottom of the frame: exactly two hands, no sleeves, no watch. No other person appears anywhere.\n\nReferences, each with one job: @Image1 is the round mouth of the orange tube slide, seen from the dim brown padded crawl tube, my hands on its rim; @Image2 is the inside of the slide's tight right-hand spiral; @Image3 is the long straight drop inside the slide toward a disc of cold blue-grey light; @Image4 is shooting out of the tube mouth high above the Playways, my hands on the orange lip; @Image5 is free fall over the ball sea, tube slides arching out of the balls below; @Image6 is the instant of hitting the ball sea, balls bursting up around my arm; @Image7 is buried under the balls, dark, thin blue light from above; @Image8 is surfacing at eye level with the balls, looking out across the ball sea; @Image9 is the Playways itself: the endless ball-sea floor with tube slides twisting in and out of it and towers rising into blue haze. Match their materials, colours and light exactly. The slide is an enclosed tube about 80 cm across, of dull faded orange rotomolded plastic with darker seam rings and fat round bolt caps, thin warm light glowing through its walls. The Playways floor is one endless sea of plastic balls in red, yellow, blue, green, orange and purple; glossy tube slides twist in and out of it like sea serpents; green-framed mesh towers with countless small amber-lit windows, rope net bridges and bubble pods rise out of it into deep blue haze. The drop from the tube mouth to the balls is about 15 metres; the towers are hundreds of metres tall.\n\n[0-5s] Climbing in and the drop. I climb out of the dim brown padded crawl tube into the round mouth of the orange slide (as in @Image1), my two hands on its scuffed rim, onto a short flat lip. The floor rolls over under me and drops away steeply; my hands grab at the walls and skid, nothing to hold. I plunge feet first down the steep chute, accelerating hard, the seam rings rushing up and past, until the chute bends into the start of a spiral. Sound: plastic squeal as I climb in, a sharp breath, a jolt as the floor drops, then the hiss of sliding rising to a roar.\n\n[5-10s] The spiral. Sliding fast inside the tight right-hand spiral (as in @Image2): the tube always turning right and down, the outside wall rising beside me, collars and bolt caps flicking past one after another, brighter patches of orange glow strobing through the walls, my hands skidding on the plastic at the bottom corners. Faster and faster, thrown against the outside of the curve, the turn hiding whatever is ahead. Sound: the rattling, squeaking roar of a body on a plastic slide, palms hissing on the walls, a hollow thump at every joint.\n\n[10-15s] The straight drop. The spiral lets go and the tube straightens and points almost straight down (as in @Image3); I drop down a long straight shaft, the collars rushing past in rings, a tiny pale disc of cold blue-grey light far below at the end, growing until it fills the middle of the frame. Sound: the slide roar rising to a howl as the shaft drops straight down, a breath held.\n\n[15-20s] Out into the Playways. The round mouth rushes up and I shoot out of it into open air high above the Playways (as in @Image4, the world of @Image9); for a moment the whole endless ball sea and the towers spread out below. Free fall, pitching forward and down (as in @Image5): my hands fly up at the bottom corners grabbing at nothing, net bridges and fat tube slides rush past, slides arching out of the balls below, the ball sea swelling. I hit the surface (as in @Image6): balls burst up across the view and I punch down into them. Sound: a sudden hollow opening into a vast reverb, rushing wind, a gasp, then a huge clattering crash of plastic balls going instantly muffled.\n\n[20-25s] Under. Under the balls (as in @Image7): dim coloured balls pressed against the view, my hands clawing at them, thin cold blue light leaking from above and slowly growing as I rise. Sound: muffled clatter, my heartbeat, pressure.\n\n[25-30s] Surfacing. My hands push up through the balls, my view breaks the surface, balls spilling off my arms (as in @Image8); I look slowly around at the hazy Playways and hold on a level view across the ball sea toward the towers. Sound: balls rolling off, a gasp, then near silence and a low hum where the party was.\n\nThe take ends on a level view across the endless ball sea toward the towers, hazy and still.\n\nCamera: handheld first-person body camera that moves like a real person's head and body, carried by the slide and by gravity; motion blur at speed; every change of direction flows out of the one before. Light: warm orange glow through the slide walls, then cold blue haze with small spotlights and warm amber windows in the Playways. Look: saturated early-1990s 35mm film, real practical sets and materials, film grain, slight halation.\n\nAudio: only the sound effects described, close and physical, no music, no dialogue.\n\nAvoid: a cut, a fade, a dissolve, a jump in time, third-person view, a mascot, a statue, any giant figure, other people, faces, text, logos, water, a water slide, a metal or sci-fi tube, lamps inside the tube, a ceiling over the Playways, cartoon or CGI look.",
+   "model.resolution": "720P",
+   "model.ratio": "9:16",
+   "model.duration": "30",
+   "model.audio": true,
+   "model.seed": 26103,
+   "model.watermark": false,
+   "model.reference_images.image1": [
+    "1",
+    0
+   ],
+   "model.reference_images.image2": [
+    "2",
+    0
+   ],
+   "model.reference_images.image3": [
+    "3",
+    0
+   ],
+   "model.reference_images.image4": [
+    "4",
+    0
+   ],
+   "model.reference_images.image5": [
+    "5",
+    0
+   ],
+   "model.reference_images.image6": [
+    "6",
+    0
+   ],
+   "model.reference_images.image7": [
+    "7",
+    0
+   ],
+   "model.reference_images.image8": [
+    "8",
+    0
+   ],
+   "model.reference_images.image9": [
+    "9",
+    0
+   ]
+  }
+ },
+ "60": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "filename_prefix": "ehih/S24_26_hw/hw30_S23_S28",
+   "format": "auto",
+   "codec": "auto",
+   "video": [
+    "50",
+    0
+   ]
+  }
+ },
+ "61": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "filename_prefix": "ehih/S24_26_hw/hw30_S23_S28_last",
+   "images": [
+    "50",
+    1
+   ]
+  }
+ }
+}

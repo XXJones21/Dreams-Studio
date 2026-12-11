@@ -1,0 +1,37 @@
+{
+ "1": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "P0_plate_a_1.png"
+  }
+ },
+ "50": {
+  "class_type": "HappyWanReferenceToVideoApi",
+  "inputs": {
+   "model": "happywan",
+   "model.prompt": "POV shot of a person going down an impossibly long, colorful tube slide for 10 seconds, before shooting out and landing in an impossible liminal space inspired by @Image1, where the camera lands with a big splash in an endless ball pit. After a beat under the balls, the camera breaks above the ball pit to see the impossible space, where distant laughter and eerie, out-of-tune, joyful music plays. They make their way through the balls to one of the large cargo net walls and start climbing it, out of the ball pit.\n\nOne continuous take, no cuts. No hands or arms are ever visible.",
+   "model.resolution": "720P",
+   "model.ratio": "9:16",
+   "model.duration": "25",
+   "model.audio": true,
+   "model.seed": 26201,
+   "model.watermark": false,
+   "model.reference_images.image1": [
+    "1",
+    0
+   ]
+  }
+ },
+ "60": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "filename_prefix": "ehih/S24_26_hw/hws1",
+   "format": "auto",
+   "codec": "auto",
+   "video": [
+    "50",
+    0
+   ]
+  }
+ }
+}

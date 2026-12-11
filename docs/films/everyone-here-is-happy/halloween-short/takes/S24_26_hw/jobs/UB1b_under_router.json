@@ -1,0 +1,27 @@
+{
+ "contents": [
+  {
+   "role": "user",
+   "parts": [
+    {
+     "text": "First-person point of view, completely buried under the surface of a deep ball pit. The whole frame is filled edge to edge with dim plastic balls in red, yellow, blue, green, orange and purple pressed right up against my face, some soft and out of focus at the lens. My two bare hands claw between them at the bottom of the frame. It is dark: only thin shafts of cold blue light filter down through small gaps between the balls near the top of the frame. No open air, no sky, no towers, no slides, no structures, nothing but balls. Muffled, close, claustrophobic.\n\nSaturated early-1990s 35mm film photograph, real plastic balls, film grain, deep shadows. Image 1 shows the colour and film look only. No people, no faces, no text."
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/jpeg",
+      "data": "@b64:../inputs/playways_short_look.jpg"
+     }
+    }
+   ]
+  }
+ ],
+ "generationConfig": {
+  "responseModalities": [
+   "IMAGE"
+  ],
+  "imageConfig": {
+   "aspectRatio": "9:16",
+   "imageSize": "2K"
+  }
+ }
+}

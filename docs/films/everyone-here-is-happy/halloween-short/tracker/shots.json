@@ -1988,20 +1988,19 @@
    "beat": "Crash",
    "zone": "playways",
    "refs": [
-    "playways",
-    "idol"
+    "playways"
    ],
    "camera": "Shoot out of the tube; the ball sea rushes up",
    "caption": "Out into open air. A sea of balls below.",
    "cast": "No people: no children, no figures, no faces.",
    "beats": [
-    "0-1 s: the round mouth of the tube rushes up and I shoot out of it into open air, high above the Playways; the giant mascot idol is far off in the middle of the space.",
+    "0-1 s: the round mouth of the tube rushes up and I shoot out of it into open air, high above the Playways.",
     "1-3.5 s: free fall, pitching forward and down; my hands fly up into the bottom corners of the frame grabbing at nothing; net catwalks and fat slide tubes rush past, the ball sea swelling below.",
     "3.5-5 s: the dull red, yellow and blue balls fill the frame and I hit the surface; balls burst across the view and I punch down into them."
    ],
    "end": "plunging under the surface, dim colored balls crushing in from every side, the light going dark.",
    "sound": "A sudden hollow opening into a vast reverb, rushing wind, a gasp, then a huge clattering crash of plastic balls going instantly muffled.",
-   "extra_avoid": "a ceiling or roof, more than one mascot, the statue moving, clean bright new plastic, cartoon style",
+   "extra_avoid": "a ceiling or roof, a mascot, a statue, any giant figure, clean bright new plastic, cartoon style",
    "index": 26,
    "raw_prompt": "",
    "status": "rdy",
@@ -2033,12 +2032,17 @@
     }
    ],
    "seam_ok": false,
-   "rev": 1,
+   "rev": 2,
    "notes": [
     {
      "who": "Claude",
      "when": "2026-11-01T18:12",
      "text": "Split from the merged S24-26 entry (Josh 2026-11-01: every shot is continuous now). The old versions are part 3/3 of the 15 s continuous take. Spiral turns right to match the blockout."
+    },
+    {
+     "who": "Claude",
+     "when": "2026-12-10T21:10",
+     "text": "Josh 2026-12-10: no giant mascot in the middle of the Playways in S24-26. Idol removed from S26 refs, beats and avoid list (S34 still uses it)."
     }
    ]
   },

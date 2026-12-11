@@ -1,0 +1,44 @@
+{
+ "1": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "blockout_f2880.png"
+  }
+ },
+ "2": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "slide_key.jpg"
+  }
+ },
+ "10": {
+  "class_type": "GeminiNanoBanana3",
+  "inputs": {
+   "prompt": "Image 1 is a grey-and-brown clay 3D blockout frame. Keep its exact camera position, angle, lens and composition, the path and size of every shape, and where the frame is open or closed; replace the clay with the real materials below. The small grey blocks at the bottom corners of Image 1 are my hands.\n\nImage 2 shows the look of the slide. Whipping out of the last right-hand turn of the spiral as the tube straightens and points steeply down a long straight shaft, the collars running away in rings; far below at the end of the shaft, a tiny pale disc of light.\n\nPhotorealistic early-1990s live-action film still, shot on 35mm film with a real wide lens, a practical set built from real physical materials, visible film grain, slight halation, natural textures and real-world scale. First-person point of view of a tired father; the only part of him that can appear is his own two bare hands and forearms at the bottom of the frame. No other people, no faces, no figures, no text, no logos.\n\nThe slide is a dull faded orange rotomolded plastic tube slide: matte chalky scuffed plastic, darker seam rings at the joints, plastic collars with fat round bolt caps, thin warm light glowing through the plastic walls. No metal, no rivets, no lamps inside the tube, no water.",
+   "resolution": "2K",
+   "resolution.aspect_ratio": "9:16",
+   "background": "opaque",
+   "thinking_level": "MEDIUM",
+   "seed": 24262,
+   "response_modalities": "IMAGE",
+   "images.image_1": [
+    "1",
+    0
+   ],
+   "images.image_2": [
+    "2",
+    0
+   ]
+  }
+ },
+ "20": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "filename_prefix": "ehih/S24_26_hw/K2_f2880",
+   "images": [
+    "10",
+    0
+   ]
+  }
+ }
+}

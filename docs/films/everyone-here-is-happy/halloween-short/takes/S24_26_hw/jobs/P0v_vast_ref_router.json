@@ -1,0 +1,27 @@
+{
+ "contents": [
+  {
+   "role": "user",
+   "parts": [
+    {
+     "text": "A view from just above the surface of an endless sea of plastic ball-pit balls in red, yellow, blue, green and purple, stretching flat to a horizon lost in haze. The space is impossibly, sickeningly vast, a megalophobia image: colossal play structures that no one could have built rise out of the balls kilometres away, mesh-caged towers, tube slides as thick as rivers coiling in and out of the ball sea like sea serpents, cargo nets the size of cliff faces, all so large and so far away that they fade into the cold blue-black haze before you can see their tops. No ceiling, only darkness far above. Tiny warm lights in the structures, too few, like distant cities at night. It does not look man-made; it looks like it grew, or has always been here. Silent, empty, ominous. The foreground balls are normal size, which makes everything else unbearably huge.\n\nSaturated early-1990s 35mm film photograph, real materials, film grain, deep shadows, slight halation. No people, no figures, no mascot, no creature, no faces, no text.\n\nImage 1 shows the materials and colours of the place; make it far larger, emptier and darker."
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/png",
+      "data": "@b64:../inputs/P0_plate_a.png"
+     }
+    }
+   ]
+  }
+ ],
+ "generationConfig": {
+  "responseModalities": [
+   "IMAGE"
+  ],
+  "imageConfig": {
+   "aspectRatio": "9:16",
+   "imageSize": "2K"
+  }
+ }
+}

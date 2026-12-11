@@ -1,0 +1,33 @@
+{
+ "contents": [
+  {
+   "role": "user",
+   "parts": [
+    {
+     "text": "First-person point of view of a tired father; the only part of him that can appear is his own two bare hands and forearms at the bottom of the frame. My hands and forearms are bare: no sleeves, no watch, no rings. I climb into the round mouth of the orange tube slide from a dim brown padded crawl tube: my two hands on the scuffed orange rim, a short flat lip just inside, and beyond it the chute rolls over and drops away steeply into the dark, darker seam rings receding down the drop.\n\nThe slide is a long enclosed tube slide of dull faded orange rotomolded plastic: matte, chalky and scuffed, darker seam rings at the joints, plastic collars with fat round bolt caps, thin warm light glowing through the plastic walls. No metal, no rivets, no lamps inside the tube, no water. Saturated early-1990s 35mm film photograph of a real practical set, film grain, slight halation. Image 1 shows the slide's material; Image 2 shows the colour and film look. No people other than my hands, no faces, no text, no logos."
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/jpeg",
+      "data": "@b64:../inputs/slide_key.jpg"
+     }
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/jpeg",
+      "data": "@b64:../inputs/playways_short_look.jpg"
+     }
+    }
+   ]
+  }
+ ],
+ "generationConfig": {
+  "responseModalities": [
+   "IMAGE"
+  ],
+  "imageConfig": {
+   "aspectRatio": "9:16",
+   "imageSize": "2K"
+  }
+ }
+}

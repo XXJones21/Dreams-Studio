@@ -1,0 +1,27 @@
+{
+ "contents": [
+  {
+   "role": "user",
+   "parts": [
+    {
+     "text": "Megalophobia. A low view from the surface of an endless ball pit, looking up. The balls in the foreground are normal-sized plastic ball-pit balls in red, yellow, blue, green and purple, and they stretch away to a hazy horizon. Rising out of the balls are play structures of impossible, inhuman size: a single green mesh-caged tower in the middle distance as wide as a skyscraper and so tall it vanishes into darkness, its thousands of tiny amber-lit windows shrinking to specks; a colossal faded orange tube slide arching overhead across the whole sky like a highway bridge before plunging back into the balls far away; cargo nets hanging like cliff faces, their ropes thick as tree trunks; more towers behind, layer after layer, each paler in the cold blue haze, too many to count. No ceiling, only blackness above. It does not look built by people; it looks grown, ancient, endless. Silent, empty and ominous, the warm colours dulled and cold.\n\nImage 1 shows the materials, colours and style of the place; keep those, but make it hundreds of times bigger, darker and emptier. Saturated early-1990s 35mm film photograph, film grain, deep shadows, slight halation. No people, no figures, no mascot, no creature, no faces, no text."
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/png",
+      "data": "@b64:../inputs/P0_plate_a.png"
+     }
+    }
+   ]
+  }
+ ],
+ "generationConfig": {
+  "responseModalities": [
+   "IMAGE"
+  ],
+  "imageConfig": {
+   "aspectRatio": "9:16",
+   "imageSize": "2K"
+  }
+ }
+}

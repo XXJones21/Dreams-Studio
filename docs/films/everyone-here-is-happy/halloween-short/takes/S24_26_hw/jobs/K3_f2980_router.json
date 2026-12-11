@@ -1,0 +1,33 @@
+{
+ "contents": [
+  {
+   "role": "user",
+   "parts": [
+    {
+     "text": "Image 1 is a grey-and-brown clay 3D blockout frame. Keep its exact camera position, angle, lens and composition, the path and size of every shape, and where the frame is open or closed; replace the clay with the real materials below. The small grey blocks at the bottom corners of Image 1 are my hands.\n\nImage 2 shows the look of the slide. Dropping straight down the long shaft, the collars rushing past; the round mouth of the tube far below is a disc of cold blue-grey light, bigger now, in the middle of the frame.\n\nPhotorealistic early-1990s live-action film still, shot on 35mm film with a real wide lens, a practical set built from real physical materials, visible film grain, slight halation, natural textures and real-world scale. First-person point of view of a tired father; the only part of him that can appear is his own two bare hands and forearms at the bottom of the frame. No other people, no faces, no figures, no text, no logos.\n\nThe slide is a dull faded orange rotomolded plastic tube slide: matte chalky scuffed plastic, darker seam rings at the joints, plastic collars with fat round bolt caps, thin warm light glowing through the plastic walls. No metal, no rivets, no lamps inside the tube, no water."
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/png",
+      "data": "@b64:../inputs/blockout_f2980.png"
+     }
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/jpeg",
+      "data": "@b64:../inputs/slide_key.jpg"
+     }
+    }
+   ]
+  }
+ ],
+ "generationConfig": {
+  "responseModalities": [
+   "IMAGE"
+  ],
+  "imageConfig": {
+   "aspectRatio": "9:16",
+   "imageSize": "2K"
+  }
+ }
+}

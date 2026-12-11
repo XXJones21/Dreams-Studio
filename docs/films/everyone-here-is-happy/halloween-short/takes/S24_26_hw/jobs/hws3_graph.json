@@ -1,0 +1,47 @@
+{
+ "1": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "P0x_surface_txt_1.png"
+  }
+ },
+ "2": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "P0y_escher_a_1.png"
+  }
+ },
+ "50": {
+  "class_type": "HappyWanReferenceToVideoApi",
+  "inputs": {
+   "model": "happywan",
+   "model.prompt": "POV shot of a person going down a long, colorful tube slide for 5 seconds, before shooting out of it and landing with a huge splash in an endless ball pit, balls exploding up all around the camera. After a beat under the balls, the camera breaks the surface and stays there, slowly looking around at an impossibly vast liminal space inspired by @Image1 and @Image2: an endless, chaotic tangle of tube slides, stairways, cargo nets and climbing cages crossing at every angle, rising into darkness with no top and no end, far too big to have been built by people. It feels ancient, empty and ominous. Distant laughter echoes, and eerie, out-of-tune, joyful music plays from somewhere far away. Then they wade slowly through the balls to one of the giant cargo net walls and start climbing it.\n\nOne continuous take, no cuts. No hands or arms are ever visible.",
+   "model.resolution": "720P",
+   "model.ratio": "9:16",
+   "model.duration": "25",
+   "model.audio": true,
+   "model.seed": 26203,
+   "model.watermark": false,
+   "model.reference_images.image1": [
+    "1",
+    0
+   ],
+   "model.reference_images.image2": [
+    "2",
+    0
+   ]
+  }
+ },
+ "60": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "filename_prefix": "ehih/S24_26_hw/hws3",
+   "format": "auto",
+   "codec": "auto",
+   "video": [
+    "50",
+    0
+   ]
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "contents": [
+  {
+   "role": "user",
+   "parts": [
+    {
+     "text": "First-person point of view of a tired father; the only part of him that can appear is his own two bare hands and forearms at the bottom of the frame. Free fall, pitched forward and looking down: the endless ball sea rushes up to fill most of the frame, two tube slides arch out of the balls and dive back in just below me, my hands fly up at the bottom corners grabbing at nothing, towers rising at the edges of the frame.\n\nThe Playways: an impossible indoor play place with no end. The entire floor, to the horizon in every direction, is one endless sea of plastic ball-pit balls in red, yellow, blue, green, orange and purple. Glossy worn tube slides in orange, red, yellow, green, blue and purple twist in and out of the ball sea like sea serpents: diving under the balls, arching up and out again, coiling around each other. Out of the sea rise green-framed mesh-caged towers stacked with countless small warm amber-lit windows, rope cargo nets and sagging net bridges strung between them, clear bubble pods, stairways and catwalks, all climbing out of sight into deep blue haze lit by small spotlights and warm practical lamps. No ceiling or roof is ever visible.\n\nSaturated early-1990s 35mm film photograph of a real practical set built from real materials: scuffed glossy rotomolded plastic, rope net, steel mesh. Film grain, slight halation around the lights, natural real-world scale. Images 1 and 2 show the look to match. No mascot, no statue, no creature, no giant figure, no people, no faces, no text, no logos."
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/jpeg",
+      "data": "@b64:../inputs/playways_source.jpg"
+     }
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/jpeg",
+      "data": "@b64:../inputs/playways_short_look.jpg"
+     }
+    }
+   ]
+  }
+ ],
+ "generationConfig": {
+  "responseModalities": [
+   "IMAGE"
+  ],
+  "imageConfig": {
+   "aspectRatio": "9:16",
+   "imageSize": "2K"
+  }
+ }
+}

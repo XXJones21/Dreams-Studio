@@ -1,0 +1,27 @@
+{
+ "contents": [
+  {
+   "role": "user",
+   "parts": [
+    {
+     "text": "View: from just above the surface of the ball sea, looking out and slightly up at the endless lattice.\n\nAn impossible indoor play place as if M. C. Escher had designed it with an unlimited budget, drawn at the overwhelming scale of Piranesi's Imaginary Prisons: megalophobia. Beyond chaotic. Thousands of tube slides, stairways, ladders, crawl tubes, rope cargo nets, net bridges, mesh cages, bubble pods and climbing frames knotted into one endless tangled lattice that fills the entire space in every direction, with no single towers or pillars, only an infinite overgrown web. Escher geometry: stairways that climb sideways and upside down, slides that loop back into themselves, platforms that face each other at right angles with different directions of down, structures repeating smaller and smaller into the distance. Below everything, an endless sea of plastic ball-pit balls in red, yellow, blue, green, orange and purple. It goes up forever into darkness and haze; no ceiling, no walls, no end. Tiny warm amber lights scattered through it like distant cities. It does not look made by people; it looks grown, ancient, and far too big. Empty, silent, ominous.\n\nSaturated early-1990s 35mm film photograph of a real place, real scuffed rotomolded plastic, rope and steel mesh, film grain, deep shadows, cold blue haze, slight halation. No people, no figures, no mascot, no creature, no faces, no text.\n\nImage 1 shows the colours, density and materials to match; make it far vaster and stranger."
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/jpeg",
+      "data": "@b64:../inputs/playways_source.jpg"
+     }
+    }
+   ]
+  }
+ ],
+ "generationConfig": {
+  "responseModalities": [
+   "IMAGE"
+  ],
+  "imageConfig": {
+   "aspectRatio": "9:16",
+   "imageSize": "2K"
+  }
+ }
+}

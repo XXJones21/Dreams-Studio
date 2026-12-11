@@ -1,0 +1,33 @@
+{
+ "contents": [
+  {
+   "role": "user",
+   "parts": [
+    {
+     "text": "Image 1 is a grey-and-brown clay 3D blockout frame. Keep its exact camera position, angle, lens and composition, the path and size of every shape, and where the frame is open or closed; replace the clay with the real materials below. The small grey blocks at the bottom corners of Image 1 are my hands.\n\nImage 2 shows the look of the Playways. The instant I hit the ball sea: dull red, yellow, blue and green plastic balls fill the frame up close and burst outward, my forearm plunging down into them at the lower centre, the light already going dim.\n\nPhotorealistic early-1990s live-action film still, shot on 35mm film with a real wide lens, a practical set built from real physical materials, visible film grain, slight halation, natural textures and real-world scale. First-person point of view of a tired father; the only part of him that can appear is his own two bare hands and forearms at the bottom of the frame. No other people, no faces, no figures, no text, no logos.\n\nThe Playways is a vast dim indoor space: a dense knot of grimy faded tube slides, torn sagging net catwalks, dark mesh-caged towers with endless small amber windows, dusty bubble pods, cold blue-grey haze, and far below a vast sea of dull red, yellow, blue and green plastic balls. No ceiling or roof is ever visible. There is no mascot, no statue and no giant figure anywhere: where the clay frame has an orange character, put more towers and tubes."
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/png",
+      "data": "@b64:../inputs/blockout_f3120.png"
+     }
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/jpeg",
+      "data": "@b64:../inputs/playways_key.jpg"
+     }
+    }
+   ]
+  }
+ ],
+ "generationConfig": {
+  "responseModalities": [
+   "IMAGE"
+  ],
+  "imageConfig": {
+   "aspectRatio": "9:16",
+   "imageSize": "2K"
+  }
+ }
+}

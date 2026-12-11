@@ -1,0 +1,21 @@
+{
+ "contents": [
+  {
+   "role": "user",
+   "parts": [
+    {
+     "text": "Megalophobia meets M. C. Escher's Relativity and Piranesi's Imaginary Prisons, as an indoor play place. A very wide view from a tiny point on the surface of an endless ball-pit sea (red, yellow, blue, green, orange, purple balls, normal size in the foreground). Ahead and above, an incomprehensibly vast, chaotic lattice of play structures fills the whole sky: tube slides, stairways, ladders, crawl tubes, cargo nets and mesh cages knotted together in every orientation at once. Stairways run up walls and along undersides upside down; slides loop through themselves and plunge into the ball sea then rise out of it again; whole sections are rotated sideways with their own direction of down; the same shapes repeat smaller and smaller, layer after layer, into the haze. The scale is unbearable: a tube slide that would hold a person is a thin coloured thread miles away; distant parts are pale silhouettes fading into cold blue-black fog, and the lattice keeps going up into darkness with no top, no ceiling and no end. Tiny amber lights scattered through it like distant cities. Nothing looks built by people; it looks grown, ancient, endless. Empty, silent, deeply ominous.\n\nSaturated early-1990s 35mm film photograph, real scuffed plastic, rope and steel mesh, strong atmospheric perspective, film grain, deep shadows, slight halation. No people, no figures, no mascot, no creature, no faces, no text."
+    }
+   ]
+  }
+ ],
+ "generationConfig": {
+  "responseModalities": [
+   "IMAGE"
+  ],
+  "imageConfig": {
+   "aspectRatio": "9:16",
+   "imageSize": "2K"
+  }
+ }
+}

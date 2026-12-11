@@ -1,0 +1,45 @@
+{
+ "contents": [
+  {
+   "role": "user",
+   "parts": [
+    {
+     "text": "Image 1 is a grey-and-brown clay 3D blockout frame. Keep its exact camera position, angle, lens and composition, the path and size of every shape, and where the frame is open or closed; replace the clay with the real materials below. The small grey blocks at the bottom corners of Image 1 are my hands.\n\nImage 2 shows the look of the orange slide; Images 3 and 4 show the look of the Playways. I shoot out of the round mouth of the orange tube into open air, high above the Playways: the worn orange lip of the tube mouth frames the bottom of the view with my two hands gripping it, the dense structures all around and the ball sea far below.\n\nPhotorealistic early-1990s live-action film still, shot on 35mm film with a real wide lens, a practical set built from real physical materials, visible film grain, slight halation, natural textures and real-world scale. First-person point of view of a tired father; the only part of him that can appear is his own two bare hands and forearms at the bottom of the frame. No other people, no faces, no figures, no text, no logos.\n\nThe slide is a dull faded orange rotomolded plastic tube slide: matte chalky scuffed plastic, darker seam rings at the joints, plastic collars with fat round bolt caps, thin warm light glowing through the plastic walls. No metal, no rivets, no lamps inside the tube, no water.\n\nThe Playways looks like the reference photos: a saturated early-1990s film photograph of an impossible indoor play place. Dense, endless, vertical: glossy worn tube slides in orange, red, yellow, green, blue and purple coiling around each other in every gap, rope cargo nets and sagging net bridges, green-framed mesh-caged towers stacked with countless small warm amber-lit windows, clear bubble pods, stairways and catwalks, deep blue haze lit by small spotlights and warm practical lamps, and far below a vast sea of plastic balls. The towers and tubes in the clay frame are placeholders for position and scale only: build them as these dense structures. The structure rises out of sight into blue haze; no ceiling or roof is visible. There is no mascot, no statue, no creature and no giant figure anywhere, and no people."
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/png",
+      "data": "@b64:../inputs/blockout_f3010.png"
+     }
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/jpeg",
+      "data": "@b64:../inputs/slide_key.jpg"
+     }
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/jpeg",
+      "data": "@b64:../inputs/playways_source.jpg"
+     }
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/jpeg",
+      "data": "@b64:../inputs/playways_short_look.jpg"
+     }
+    }
+   ]
+  }
+ ],
+ "generationConfig": {
+  "responseModalities": [
+   "IMAGE"
+  ],
+  "imageConfig": {
+   "aspectRatio": "9:16",
+   "imageSize": "2K"
+  }
+ }
+}

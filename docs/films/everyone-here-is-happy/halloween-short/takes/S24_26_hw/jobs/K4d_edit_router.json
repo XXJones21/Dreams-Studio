@@ -1,0 +1,39 @@
+{
+ "contents": [
+  {
+   "role": "user",
+   "parts": [
+    {
+     "text": "Edit Image 1. Keep the bottom part exactly as it is: the worn orange lip of the tube mouth with its bolts, my two hands gripping it, and the open drop to the ball sea just beyond it, with the same camera angle and lens.\n\nReplace everything above and around the ball sea with the Playways exactly as it looks in Images 2 and 3: a dense, endless, vertical tangle of glossy worn tube slides in orange, red, yellow, green, blue and purple coiling around each other, rope cargo nets and sagging net bridges, green-framed mesh-caged towers with countless small warm amber-lit windows, clear bubble pods, stairways and catwalks, deep blue haze lit by small spotlights and warm lamps, rising out of sight; the vast ball sea far below. Remove the plain cylindrical columns with spiral pipes wrapped around them entirely.\n\nSaturated early-1990s 35mm film photograph, real practical set, film grain, slight halation. No ceiling or roof, no mascot, no statue, no creature, no people, no text."
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/png",
+      "data": "@b64:../inputs/K4b_base.png"
+     }
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/jpeg",
+      "data": "@b64:../inputs/playways_source.jpg"
+     }
+    },
+    {
+     "inlineData": {
+      "mimeType": "image/jpeg",
+      "data": "@b64:../inputs/playways_short_look.jpg"
+     }
+    }
+   ]
+  }
+ ],
+ "generationConfig": {
+  "responseModalities": [
+   "IMAGE"
+  ],
+  "imageConfig": {
+   "aspectRatio": "9:16",
+   "imageSize": "2K"
+  }
+ }
+}

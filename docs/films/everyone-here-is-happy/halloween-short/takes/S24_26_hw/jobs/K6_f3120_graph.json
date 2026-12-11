@@ -1,0 +1,44 @@
+{
+ "1": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "blockout_f3120.png"
+  }
+ },
+ "2": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "playways_key.jpg"
+  }
+ },
+ "10": {
+  "class_type": "GeminiNanoBanana3",
+  "inputs": {
+   "prompt": "Image 1 is a grey-and-brown clay 3D blockout frame. Keep its exact camera position, angle, lens and composition, the path and size of every shape, and where the frame is open or closed; replace the clay with the real materials below. The small grey blocks at the bottom corners of Image 1 are my hands.\n\nImage 2 shows the look of the Playways. The instant I hit the ball sea: dull red, yellow, blue and green plastic balls fill the frame up close and burst outward, my forearm plunging down into them at the lower centre, the light already going dim.\n\nPhotorealistic early-1990s live-action film still, shot on 35mm film with a real wide lens, a practical set built from real physical materials, visible film grain, slight halation, natural textures and real-world scale. First-person point of view of a tired father; the only part of him that can appear is his own two bare hands and forearms at the bottom of the frame. No other people, no faces, no figures, no text, no logos.\n\nThe Playways is a vast dim indoor space: a dense knot of grimy faded tube slides, torn sagging net catwalks, dark mesh-caged towers with endless small amber windows, dusty bubble pods, cold blue-grey haze, and far below a vast sea of dull red, yellow, blue and green plastic balls. No ceiling or roof is ever visible. There is no mascot, no statue and no giant figure anywhere: where the clay frame has an orange character, put more towers and tubes.",
+   "resolution": "2K",
+   "resolution.aspect_ratio": "9:16",
+   "background": "opaque",
+   "thinking_level": "MEDIUM",
+   "seed": 24266,
+   "response_modalities": "IMAGE",
+   "images.image_1": [
+    "1",
+    0
+   ],
+   "images.image_2": [
+    "2",
+    0
+   ]
+  }
+ },
+ "20": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "filename_prefix": "ehih/S24_26_hw/K6_f3120",
+   "images": [
+    "10",
+    0
+   ]
+  }
+ }
+}
